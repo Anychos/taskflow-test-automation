@@ -48,14 +48,19 @@ jobs:
         working-directory: application
         run: |
           cp .env.example .env
-          docker compose -p smoke-ci up -d --build --wait --wait-timeout 120 frontend
+          cp notification-service/.env.example notification-service/.env
+          docker network create taskflow-network
+          docker compose -p smoke-notifications --env-file notification-service/.env -f notification-service/compose.yaml up -d --build --wait --wait-timeout 120
+          docker compose -p smoke-ci -f compose.yaml -f compose.notifications.yaml up -d --build --wait --wait-timeout 120
 
       - name: Запуск тестов
         id: tests
         env:
           HTTP_CLIENT.BASE_URL: http://localhost:8000
           HTTP_CLIENT.TIMEOUT: '10'
-        run: python -m pytest
+        run: |
+          cp .env.example .env
+          python -m pytest
 
       - name: Проверка наличия результатов Allure
         id: results
@@ -160,9 +165,24 @@ jobs:
       - name: Просмотр логов приложения при ошибке
         if: failure() && steps.application.outcome == 'success'
         working-directory: application
-        run: docker compose -p smoke-ci logs --no-color
+        run: |
+          if [ -f .env ]; then
+            docker compose -p smoke-ci -f compose.yaml -f compose.notifications.yaml logs --no-color
+          fi
+          if [ -f notification-service/.env ]; then
+            docker compose -p smoke-notifications --env-file notification-service/.env -f notification-service/compose.yaml logs --no-color
+          fi
 
       - name: Остановка приложения
         if: always() && steps.application.outcome == 'success'
         working-directory: application
-        run: docker compose -p smoke-ci down --volumes
+        run: |
+          if [ -f .env ]; then
+            docker compose -p smoke-ci -f compose.yaml -f compose.notifications.yaml down --volumes
+          fi
+          if [ -f notification-service/.env ]; then
+            docker compose -p smoke-notifications --env-file notification-service/.env -f notification-service/compose.yaml down --volumes
+          fi
+          if docker network inspect taskflow-network >/dev/null 2>&1; then
+            docker network rm taskflow-network
+          fi

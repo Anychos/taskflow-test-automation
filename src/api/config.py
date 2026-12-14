@@ -11,6 +11,15 @@ class HttpClientSettings(BaseModel):
         return str(self.base_url).rstrip("/")
 
 
+class NotificationClient(BaseModel):
+    api_key: str
+    base_url: HttpUrl
+
+    @property
+    def url(self) -> str:
+        return str(self.base_url).rstrip("/")
+
+
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -19,6 +28,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
     http_client: HttpClientSettings
+    notification_client: NotificationClient
 
 
 settings = Settings()

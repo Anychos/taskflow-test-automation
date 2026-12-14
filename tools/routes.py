@@ -10,6 +10,8 @@ class APIRoute(StrEnum):
 
     TASKS = "/api/v1/tasks"
 
+    NOTIFICATIONS = "/api/v1/notifications"
+
     HEALTH = "/health"
 
 

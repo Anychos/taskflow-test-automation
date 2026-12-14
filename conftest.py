@@ -13,6 +13,7 @@ pytest_plugins = [
     "src.api.fixtures.tasks",
     "src.ui.fixtures.browser",
     "src.ui.fixtures.pages",
+    "src.api.fixtures.notifications",
 ]
 
 
