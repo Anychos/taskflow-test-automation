@@ -1,5 +1,12 @@
 __pycache__
 .agents
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/taskflow-commit/
+/.agents/skills/taskflow-commit/*
+!/.agents/skills/taskflow-commit/SKILL.md
 .pytest_cache
 .ruff_cache
 .venv
@@ -7,6 +14,7 @@ __init__.py
 logs
 swagger-cache
 AGENTS.md
+!/AGENTS.md
 .env
 allure-results/
 allure-report/
