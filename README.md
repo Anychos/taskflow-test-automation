@@ -1,15 +1,24 @@
 # Автоматизация тестирования TaskFlow
 
-Учебный проект для практики автоматизации тестирования приложения [TaskFlow](https://github.com/Anychos/autimation-testing-project-app). В проекте реализованы API- и UI-тесты авторизации и работы с задачами.
+[![GitHub Actions — API и UI тесты в main](https://github.com/Anychos/taskflow-test-automation/actions/workflows/smoke.yml/badge.svg?branch=main)](https://github.com/Anychos/taskflow-test-automation/actions/workflows/smoke.yml?query=branch%3Amain)
+
+Учебный проект автоматизации тестирования системы управления задачами TaskFlow. API- и UI-тесты проверяют регистрацию, вход и управление задачами. На уровне API также проверяются разграничение доступа к задачам и асинхронные уведомления. GitHub Actions запускает тесты и публикует результаты в Allure Report.
+
+[Открыть последний Allure Report](https://anychos.github.io/taskflow-test-automation/) · [Репозиторий приложения TaskFlow](https://github.com/Anychos/autimation-testing-project-app)
+
+![Обзор запуска №17 в Allure Report: 28 тестов прошли успешно](docs/allure-report.png)
+
+*Обзор запуска №17 в Allure Report.*
 
 ## Что проверяется
 
 **API:**
 
 - Регистрация и вход: успешные сценарии, некорректные данные, повторная регистрация и ошибки входа. После успешного входа тест проверяет данные текущего пользователя через `/api/v1/auth/me`.
-- Задачи: создание, получение одной задачи и списка, изменение и удаление.
+- Задачи: создание, получение одной задачи и списка, частичное изменение, очистка срока и удаление.
 - Граничные значения названия задачи и некорректные параметры списка.
 - Изоляция данных: другой пользователь не видит задачу и не может её прочитать или удалить.
+- Асинхронные уведомления о регистрации пользователя, создании, изменении статуса и удалении задачи.
 
 **UI:** регистрация, вход, создание, изменение и удаление задачи. Сценарии задач проверяют результат после перезагрузки страницы.
 
@@ -29,15 +38,7 @@
 
 ## Подготовка к запуску
 
-Понадобятся Python 3.12, Docker и Docker Compose. Скачайте [репозиторий приложения](https://github.com/Anychos/autimation-testing-project-app), затем в его папке выполните:
-
-```powershell
-Copy-Item .env.example .env
-# Укажите локальный POSTGRES_PASSWORD в .env приложения.
-docker compose up -d --build --wait
-```
-
-В корне этого репозитория создайте виртуальное окружение, установите зависимости и подготовьте настройки тестов:
+Понадобятся Python 3.12, Docker и Docker Compose. Используйте Python 3.12 локально и в GitHub Actions. В корне репозитория с тестами создайте виртуальное окружение, установите зависимости и подготовьте `.env`:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -50,42 +51,59 @@ Copy-Item .env.example .env
 
 UI-тесты по умолчанию открывают `http://localhost:5173`. Для другого адреса frontend передайте `--base-url`, например `--base-url=http://localhost:15173`, а адрес API укажите в настройках тестов. Используйте одинаковое имя хоста для frontend и API, чтобы браузер получил cookie авторизации; адреса должны быть разрешены в `ALLOWED_ORIGINS` приложения. Для UI-тестов нужны frontend и backend, для API-тестов достаточно backend.
 
+## Запуск тестов
+
+### Базовый запуск без уведомлений
+
+В корне [репозитория приложения](https://github.com/Anychos/autimation-testing-project-app) создайте `.env` из `.env.example`, задайте локальный `POSTGRES_PASSWORD` и поднимите frontend, backend и PostgreSQL:
+
+```powershell
+docker compose up -d --build --wait
+```
+
+В корне репозитория с тестами запустите API- и UI-тесты без сценариев уведомлений:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -m "not notifications"
+```
+
+### Полный запуск с уведомлениями
+
+Запустите приложение по [инструкции TaskFlow](https://github.com/Anychos/autimation-testing-project-app#запуск-с-уведомлениями). В этом режиме два Compose-проекта используют общую Docker-сеть. Помимо основных компонентов запускаются Notification API, Worker, отдельная PostgreSQL, RabbitMQ, Mailpit и Outbox Publisher.
+
+В `.env` тестового проекта установите `NOTIFICATION_CLIENT.API_KEY` равным `INTERNAL_SERVICE_TOKEN` из обоих файлов `.env` приложения. `NOTIFICATION_CLIENT.BASE_URL` по умолчанию указывает на `http://localhost:8001`. Если изменили порт Notification API, укажите здесь новый адрес.
+
+```powershell
+# Весь набор тестов
+.\.venv\Scripts\python.exe -m pytest
+
+# Только сценарии уведомлений
+.\.venv\Scripts\python.exe -m pytest -m notifications
+```
+
+### Запуск отдельных наборов
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/api -m "not notifications"
+.\.venv\Scripts\python.exe -m pytest tests/ui
+.\.venv\Scripts\python.exe -m pytest -m smoke
+.\.venv\Scripts\python.exe -m pytest -m "regression and not notifications"
+.\.venv\Scripts\python.exe -m pytest tests/api/test_tasks.py
+```
+
+Тесты и фикстуры регистрируют пользователей. Созданные через фикстуры задачи и задачи, ID которых зарегистрирован для очистки, удаляются после тестов; если тест уже удалил задачу, очистка учитывает ответ `TASK_NOT_FOUND`. Пользователи автоматически не удаляются, поэтому используйте тестовое окружение.
+
 ## Покрытие OpenAPI
 
 Swagger Coverage Tool собирает данные запросов API-клиентов. Для отчёта запустите тестовое приложение с OpenAPI по адресу из `swagger_coverage_config.yaml`, затем выполните из корня проекта:
 
 ```powershell
 .\.venv\Scripts\swagger-coverage-tool.exe clear-results
-.\.venv\Scripts\python.exe -m pytest tests/api
+.\.venv\Scripts\python.exe -m pytest tests/api -m "not notifications"
 .\.venv\Scripts\swagger-coverage-tool.exe save-report
 ```
 
 Откройте `swagger-coverage-report.html` в браузере. Машиночитаемый отчёт сохраняется в `swagger-coverage-report.json`, история — в `swagger-coverage-history.json`. `clear-results` удаляет JSON-файлы из `coverage-results`, чтобы отчёт содержал результаты текущего запуска. Подготовительные запросы и очистка через API-клиенты также учитываются. Для другого адреса API измените `swagger_url` в конфигурации или задайте путь к отдельной конфигурации через `SWAGGER_COVERAGE_CONFIG_FILE_YAML`.
-
-## Запуск тестов
-
-Команды выполняются из корня тестового проекта при запущенном тестовом приложении:
-
-```powershell
-# Все тесты
-.\.venv\Scripts\python.exe -m pytest
-
-# Только API или UI
-.\.venv\Scripts\python.exe -m pytest tests/api
-.\.venv\Scripts\python.exe -m pytest tests/ui
-
-# Smoke- и регрессионные тесты
-.\.venv\Scripts\python.exe -m pytest -m smoke
-.\.venv\Scripts\python.exe -m pytest -m regression
-
-# Отдельные модули
-.\.venv\Scripts\python.exe -m pytest tests/api/test_auth.py
-.\.venv\Scripts\python.exe -m pytest tests/api/test_tasks.py
-.\.venv\Scripts\python.exe -m pytest tests/ui/test_auth.py
-.\.venv\Scripts\python.exe -m pytest tests/ui/test_tasks.py
-```
-
-Тесты и фикстуры регистрируют пользователей. Созданные через фикстуры задачи и задачи, ID которых зарегистрирован для очистки, удаляются после тестов; если тест уже удалил задачу, очистка учитывает ответ `TASK_NOT_FOUND`. Пользователи автоматически не удаляются, поэтому используйте тестовое окружение.
 
 ## Отчёты и артефакты
 
@@ -97,7 +115,7 @@ Swagger Coverage Tool собирает данные запросов API-кли�
 
 ## Тесты в GitHub Actions
 
-При push в ветки, кроме `gh-pages`, workflow получает репозиторий приложения, устанавливает Chromium, запускает frontend, backend и PostgreSQL через Docker Compose и выполняет все API- и UI-тесты. Контейнеры и их тома удаляются после запуска; при ошибке в журнал выводятся логи приложения.
+При push в ветки, кроме `gh-pages`, workflow получает репозиторий приложения, устанавливает Chromium и поднимает полный стенд с уведомлениями через Docker Compose. После запуска всех API- и UI-тестов workflow удаляет контейнеры и тома. При ошибке в журнал выводятся логи приложения.
 
 Workflow формирует отчёт Allure из результатов API- и UI-тестов, включая блок **Environment** и HTTP-вложения. GitHub Pages хранит до пяти отчётов с историей. Ссылка на опубликованный отчёт добавляется в сводку запуска GitHub Actions.
 
@@ -113,7 +131,7 @@ src/api/config.py   Загрузка настроек API
 src/ui/components/ Компоненты страниц
 src/ui/fixtures/   Фикстуры браузера и страниц
 src/ui/pages/      Page Object страниц приложения
-tests/api/          API-тесты авторизации и задач
+tests/api/          API-тесты авторизации, задач и уведомлений
 tests/ui/           UI-тесты авторизации и задач
 tools/              Маршруты API и UI, генерация данных, трекер OpenAPI и модули Allure
 swagger_coverage_config.yaml  Настройки отчёта OpenAPI
@@ -125,7 +143,6 @@ requirements.txt    Зависимости проекта
 
 ## TODO
 
-- [ ] Автоматизация тестирования сервиса уведомлений.
 - [ ] Автоматизация тестирования мобильного приложения TaskFlow.
 - [ ] Нагрузочное тестирование TaskFlow.
 

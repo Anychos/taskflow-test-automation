@@ -17,13 +17,15 @@ from src.api.assertions.base import (
 from src.api.clients.auth import AuthAPIClient
 from src.api.fixtures.auth import UserFixture
 from src.api.schemas.auth import (
+    LoginRequestSchema,
     LoginResponseSchema,
     RegisterRequestSchema,
     RegisterResponseSchema,
     UserResponseSchema,
 )
 from src.api.schemas.errors import BaseErrorSchema, ErrorDetailSchema, HttpErrorSchema
-from tools.allure import Epic, Feature, Priority, Story
+from tools.allure import Epic, Feature, Story
+from tools.data_generator import fake_en
 
 
 @pytest.mark.api
@@ -35,7 +37,7 @@ class TestAuth:
     @pytest.mark.smoke
     @allure.story(Story.REGISTRATION)
     @allure.title("Регистрация пользователя")
-    @allure.severity(Priority.CRITICAL)
+    @allure.severity(allure.severity_level.CRITICAL)
     def test_registration_new_user_returns_201(
         self, auth_client: AuthAPIClient
     ) -> None:
@@ -57,7 +59,7 @@ class TestAuth:
     @pytest.mark.smoke
     @allure.story(Story.LOGIN)
     @allure.title("Логин пользователя")
-    @allure.severity(Priority.CRITICAL)
+    @allure.severity(allure.severity_level.CRITICAL)
     def test_login_existing_user_returns_200(
         self, auth_client: AuthAPIClient, registered_user: UserFixture
     ) -> None:
@@ -144,7 +146,7 @@ class TestAuth:
     )
     @allure.story(Story.REGISTRATION)
     @allure.title("Регистрация пользователя с некорректными данными {param_id}")
-    @allure.severity(Priority.MAJOR)
+    @allure.severity(allure.severity_level.NORMAL)
     def test_registration_incorrect_data_returns_422(
         self,
         auth_client: AuthAPIClient,
@@ -173,7 +175,7 @@ class TestAuth:
 
     @allure.story(Story.REGISTRATION)
     @allure.title("Регистрация пользователя с зарегистрированным email")
-    @allure.severity(Priority.MAJOR)
+    @allure.severity(allure.severity_level.NORMAL)
     def test_registration_with_existing_email_returns_409(
         self, auth_client: AuthAPIClient, registered_user: UserFixture
     ) -> None:
@@ -203,7 +205,7 @@ class TestAuth:
 
     @allure.story(Story.LOGIN)
     @allure.title("Логин несуществующего пользователя")
-    @allure.severity(Priority.MEDIUM)
+    @allure.severity(allure.severity_level.NORMAL)
     def test_login_nonexistent_user_returns_401(
         self, auth_client: AuthAPIClient
     ) -> None:
@@ -215,7 +217,9 @@ class TestAuth:
                 details=[],
             )
         )
-        login_request = RegisterRequestSchema()
+        login_request = LoginRequestSchema(
+            email=fake_en.email(), password=fake_en.password()
+        )
 
         # Act
         login_response = auth_client.login_api(body=login_request)
@@ -231,7 +235,7 @@ class TestAuth:
 
     @allure.story(Story.LOGIN)
     @allure.title("Логин пользователя с некорректным паролем")
-    @allure.severity(Priority.MAJOR)
+    @allure.severity(allure.severity_level.NORMAL)
     def test_login_existing_user_incorrect_password_returns_401(
         self, auth_client: AuthAPIClient, registered_user: UserFixture
     ) -> None:
@@ -243,7 +247,11 @@ class TestAuth:
                 details=[],
             )
         )
-        login_request = RegisterRequestSchema(email=registered_user.email)
+        password = registered_user.password
+        first_character = "?" if password.startswith("!") else "!"
+        login_request = LoginRequestSchema(
+            email=registered_user.email, password=first_character + password[1:]
+        )
 
         # Act
         login_response = auth_client.login_api(body=login_request)

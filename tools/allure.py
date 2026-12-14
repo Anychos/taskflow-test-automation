@@ -18,9 +18,3 @@ class Story(StrEnum):
     TASKS_CREATE = "Tasks_Create"
     TASKS_EDIT = "Tasks_Edit"
     TASKS_DELETE = "Tasks_Delete"
-
-
-class Priority(StrEnum):
-    CRITICAL = "Critical"
-    MAJOR = "Major"
-    MEDIUM = "Medium"

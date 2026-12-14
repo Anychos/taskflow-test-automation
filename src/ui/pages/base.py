@@ -1,5 +1,4 @@
 import allure
-from httpx import URL
 from playwright.sync_api import Page, expect
 
 
@@ -8,11 +7,11 @@ class BasePage:
         self.page = page
 
     @allure.step("Открытие страницы с URL: {url}")
-    def open(self, url: URL) -> Page:
+    def open(self, url: str) -> None:
         self.page.goto(url)
 
     @allure.step("Обновление страницы")
-    def reload(self) -> Page:
+    def reload(self) -> None:
         self.page.reload()
 
     @allure.step("Проверка URL страницы")

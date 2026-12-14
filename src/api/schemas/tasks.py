@@ -1,8 +1,8 @@
 from datetime import date, datetime
-from typing import Literal
+from typing import Literal, Self
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from tools.data_generator import fake_en
 
@@ -66,10 +66,17 @@ class GetTaskResponseSchema(BaseTaskSchema):
 class PatchTaskRequestSchema(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
+    # Defaults allow omission. The field types reject explicit null.
     title: str = Field(default=None, min_length=3, max_length=100)
     description: str = Field(default=None, max_length=500)
-    status: Literal["todo", "in_progress", "done"] = None
+    status: Literal["todo", "in_progress", "done"] = Field(default=None)
     due_date: date | None = None
+
+    @model_validator(mode="after")
+    def require_at_least_one_field(self) -> Self:
+        if not self.model_fields_set:
+            raise ValueError("At least one field is required")
+        return self
 
 
 class PatchTaskResponseSchema(BaseTaskSchema):
