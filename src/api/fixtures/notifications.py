@@ -10,7 +10,7 @@ from src.api.fixtures.auth import UserFixture
 def notifications_client(
     registered_user: UserFixture,
 ) -> Iterator[NotificationAPIClient]:
-    client = get_notifications_client(registered_user)
+    client = get_notifications_client(registered_user.user_id)
 
     try:
         yield client

@@ -18,9 +18,10 @@ from src.api.assertions.tasks import (
 )
 from src.api.clients.tasks import TasksAPIClient
 from src.api.fixtures.auth import UserFixture
-from src.api.fixtures.tasks import TaskFixture
+from src.api.fixtures.tasks import TaskFactory, TaskFixture
 from src.api.schemas.errors import BaseErrorSchema, ErrorDetailSchema, HttpErrorSchema
 from src.api.schemas.tasks import (
+    BaseTaskSchema,
     CreateTaskRequestSchema,
     CreateTaskResponseSchema,
     GetTaskResponseSchema,
@@ -29,6 +30,7 @@ from src.api.schemas.tasks import (
     PaginationSchema,
     PatchTaskRequestSchema,
     PatchTaskResponseSchema,
+    TaskStatus,
 )
 from tools.allure import Epic, Feature, Story
 
@@ -319,3 +321,84 @@ class TestTasks:
         assert_status_code(expected=HTTPStatus.OK, actual=owner_response.status_code)
         owner_task = GetTaskResponseSchema.model_validate_json(owner_response.content)
         assert_get_task_response(created_task.response, owner_task)
+
+    def test_empty_search_results_returns_empty_list(
+        self, tasks_client: TasksAPIClient
+    ) -> None:
+        search_params = GetTasksQueryParamsSchema(q="empty results")
+        expected_response = GetTasksResponseSchema(
+            items=[],
+            pagination=PaginationSchema(
+                page=search_params.page,
+                limit=search_params.limit,
+                total=0,
+                pages=0,
+            ),
+        )
+
+        response = tasks_client.get_tasks_list_api(params=search_params)
+
+        assert_status_code(expected=HTTPStatus.OK, actual=response.status_code)
+        response_data = GetTasksResponseSchema.model_validate_json(response.content)
+        assert_get_tasks_response(
+            expected_items=expected_response.items,
+            expected_pagination=expected_response.pagination,
+            actual=response_data,
+        )
+
+    @pytest.mark.parametrize(
+        "status",
+        [
+            pytest.param(
+                "todo",
+                id="to-do",
+            ),
+            pytest.param(
+                "in_progress",
+                id="in-progress",
+            ),
+            pytest.param(
+                "done",
+                id="done",
+            ),
+        ],
+    )
+    def test_filter_tasks_list_by_status_returns_200(
+        self,
+        status: TaskStatus,
+        tasks_client: TasksAPIClient,
+        task_factory: TaskFactory,
+    ) -> None:
+        task = task_factory(status)
+        other_status = "in_progress" if status == "todo" else "todo"
+        task_factory(other_status)
+        search_params = GetTasksQueryParamsSchema(status=status)
+        expected_response = GetTasksResponseSchema(
+            items=[
+                BaseTaskSchema(
+                    title=task.title,
+                    description=task.description,
+                    status=status,
+                    due_date=task.due_date,
+                    id=task.id,
+                    owner_id=task.owner_id,
+                    created_at=task.created_at,
+                    updated_at=task.updated_at,
+                )
+            ],
+            pagination=PaginationSchema(
+                page=search_params.page,
+                limit=search_params.limit,
+                total=1,
+                pages=1,
+            ),
+        )
+        response = tasks_client.get_tasks_list_api(params=search_params)
+
+        assert_status_code(HTTPStatus.OK, response.status_code)
+        response_data = GetTasksResponseSchema.model_validate_json(response.content)
+        assert_get_tasks_response(
+            expected_items=expected_response.items,
+            expected_pagination=expected_response.pagination,
+            actual=response_data,
+        )

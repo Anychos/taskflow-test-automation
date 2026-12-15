@@ -4,7 +4,6 @@ from httpx import Response
 
 from src.api.clients.base import BaseAPIClient
 from src.api.clients.notification_client_builder import notification_client_builder
-from src.api.fixtures.auth import UserFixture
 from tools.routes import APIRoute
 
 
@@ -31,5 +30,5 @@ class NotificationAPIClient(BaseAPIClient):
         return self.patch(url=f"{APIRoute.NOTIFICATIONS}/{id}/unread")
 
 
-def get_notifications_client(registered_user: UserFixture) -> NotificationAPIClient:
-    return NotificationAPIClient(client=notification_client_builder(registered_user))
+def get_notifications_client(user_id: UUID) -> NotificationAPIClient:
+    return NotificationAPIClient(client=notification_client_builder(user_id))

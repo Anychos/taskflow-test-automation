@@ -1,5 +1,4 @@
-from collections.abc import Iterator
-from datetime import date
+from collections.abc import Callable, Iterator
 from http import HTTPStatus
 from uuid import UUID
 
@@ -12,7 +11,12 @@ from src.api.clients.tasks import TasksAPIClient, get_tasks_client
 from src.api.fixtures.auth import UserFixture
 from src.api.schemas.auth import LoginRequestSchema, RegisterRequestSchema
 from src.api.schemas.errors import HttpErrorSchema
-from src.api.schemas.tasks import CreateTaskRequestSchema, CreateTaskResponseSchema
+from src.api.schemas.tasks import (
+    CreateTaskRequestSchema,
+    CreateTaskResponseSchema,
+    TaskStatus,
+)
+from tools.data_generator import fake_en
 
 
 class TaskFixture(BaseModel):
@@ -22,6 +26,9 @@ class TaskFixture(BaseModel):
     @property
     def task_id(self) -> UUID:
         return self.response.id
+
+
+TaskFactory = Callable[[TaskStatus], CreateTaskResponseSchema]
 
 
 @pytest.fixture
@@ -70,10 +77,30 @@ def created_task(
     tasks_client: TasksAPIClient, task_ids_to_cleanup: list[UUID]
 ) -> TaskFixture:
     request = CreateTaskRequestSchema(
-        description="Prepare the release checklist",
+        description=fake_en.task_description(),
         status="in_progress",
-        due_date=date(2030, 6, 15),
+        due_date=fake_en.task_due_date(),
     )
     response = tasks_client.create_task(request)
     task_ids_to_cleanup.append(response.id)
     return TaskFixture(request=request, response=response)
+
+
+@pytest.fixture
+def task_factory(
+    tasks_client: TasksAPIClient,
+    task_ids_to_cleanup: list[UUID],
+) -> TaskFactory:
+    def _create_task(
+        status: TaskStatus,
+    ) -> CreateTaskResponseSchema:
+        request = CreateTaskRequestSchema(
+            description=fake_en.task_description(),
+            status=status,
+            due_date=fake_en.task_due_date(),
+        )
+        response = tasks_client.create_task(request)
+        task_ids_to_cleanup.append(response.id)
+        return response
+
+    return _create_task
