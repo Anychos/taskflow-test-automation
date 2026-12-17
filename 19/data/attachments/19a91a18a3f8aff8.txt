@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:41 GMT
+server: uvicorn
+content-length: 403
+content-type: application/json
+
+{
+  "id": "7c6e3ad2-eebc-48a6-ab85-9c34b4ee5f88",
+  "event_id": "e8a52919-9521-4337-b11e-7e5884aac303",
+  "user_id": "ff7db0ad-50fc-4bd4-aade-3deba544baa1",
+  "event_type": "task.completed",
+  "task_id": "51745ff5-728a-460d-8f06-c4a4919d094a",
+  "title": "Task completed",
+  "message": "Congratulations! You have completed \"Task: Draw discuss mission.\".",
+  "is_read": false,
+  "created_at": "2026-12-14T12:18:41.060733Z",
+  "read_at": null
+}

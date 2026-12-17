@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:20 GMT
+server: uvicorn
+content-length: 318
+content-type: application/json
+x-correlation-id: dba7ca42-a87c-429c-bb48-ddf5771f3ce4
+
+{
+  "title": "Task: Should meeting kid nation across.",
+  "description": "Review the test results",
+  "status": "in_progress",
+  "due_date": "2030-06-20",
+  "id": "09e12221-0bce-4f79-9af2-0f8aa20a2258",
+  "owner_id": "19243ee2-55cf-4c17-9384-c7182386504a",
+  "created_at": "2026-12-17T15:56:20.377514Z",
+  "updated_at": "2026-12-17T15:56:20.377516Z"
+}

@@ -1,0 +1,1 @@
+curl --request DELETE --url http://localhost:8000/api/v1/tasks/4bfb5ba5-fd7d-4277-9535-71941b929b17 --header 'host: localhost:8000' --header 'accept: */*' --header 'accept-encoding: gzip, deflate' --header 'connection: keep-alive' --header 'user-agent: python-httpx/0.28.1' --header 'origin: http://localhost:8000' --header 'x-csrf-token: [REDACTED]' --header 'cookie: [REDACTED]'

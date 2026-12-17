@@ -1,0 +1,14 @@
+HTTP/1.1 401 Unauthorized
+date: Mon, 14 Dec 2026 12:18:36 GMT
+server: uvicorn
+content-length: 91
+content-type: application/json
+x-correlation-id: 686a5504-2c6f-49fe-93bf-354b0ba8d358
+
+{
+  "error": {
+    "code": "INVALID_CREDENTIALS",
+    "message": "Invalid email or password",
+    "details": []
+  }
+}

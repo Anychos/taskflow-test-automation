@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:36 GMT
+server: uvicorn
+content-length: 109
+content-type: application/json
+x-correlation-id: 4df1d9e2-c69d-4eec-bc33-0b1fb8ca8963
+
+{
+  "id": "3c38d738-44ce-47fa-8353-9f543db811cc",
+  "email": "taskflow-21e7da9d18244869acc716b21915f58c@example.com"
+}

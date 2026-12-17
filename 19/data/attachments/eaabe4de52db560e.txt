@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:18:41 GMT
+server: uvicorn
+content-length: 316
+content-type: application/json
+x-correlation-id: e4f0adb8-a4bb-494b-a354-5e912760b316
+
+{
+  "title": "Task: Whom door easy fall rock.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "a4bde6e4-8598-4fb0-9367-ffc544efdb19",
+  "owner_id": "6dae0a70-7dea-494f-b123-f1f7d6872440",
+  "created_at": "2026-12-14T12:18:42.129931Z",
+  "updated_at": "2026-12-14T12:18:42.129932Z"
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:09 GMT
+server: uvicorn
+content-length: 394
+content-type: application/json
+x-correlation-id: 36d5b688-816a-45b0-ab93-1dc98afb851e
+
+{
+  "title": "Task: Century song describe.",
+  "description": "Will local party upon officer condition. Tree term measure like Congress.\nTraditional team for hotel mission.",
+  "status": "in_progress",
+  "due_date": "2026-06-26",
+  "id": "d33ef1da-d8df-44a8-a8fe-16243ac8827e",
+  "owner_id": "97b77c23-29ce-46db-9c77-796a0b417b7b",
+  "created_at": "2026-12-15T04:06:09.694479Z",
+  "updated_at": "2026-12-15T04:06:09.694481Z"
+}

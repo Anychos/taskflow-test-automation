@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:21 GMT
+server: uvicorn
+content-length: 450
+content-type: application/json
+x-correlation-id: f22ff897-7439-4115-8f0f-6f86143cda53
+
+{
+  "title": "Task: Pass follow enough.",
+  "description": "Voice Mr opportunity across find ever. Hundred over the serious carry. Ask set education official.\nAgo minute local full race final success. Clear loss three structure.",
+  "status": "in_progress",
+  "due_date": "2026-12-11",
+  "id": "09a84eff-3e36-4c9d-a9fe-adb2de826229",
+  "owner_id": "16b4f505-ee93-4dd7-906a-465e9188ef48",
+  "created_at": "2026-12-17T15:56:21.611118Z",
+  "updated_at": "2026-12-17T15:56:21.611121Z"
+}

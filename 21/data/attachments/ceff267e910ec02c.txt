@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:43 GMT
+server: uvicorn
+content-length: 1172
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "64242606-60f0-425b-b8d4-6f8128f1d1a6",
+      "event_id": "ce1c46a0-490a-48a4-b0a0-7debab7dfe48",
+      "user_id": "8363a864-b00b-4cc0-bc3b-13aea7a9f35e",
+      "event_type": "task.deleted",
+      "task_id": "7d0f0992-53df-454b-8a06-22650e0d6748",
+      "title": "Task deleted",
+      "message": "Your task \"Task: Late his.\" has been deleted.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:43.832888Z",
+      "read_at": null
+    },
+    {
+      "id": "9b33f9ae-8eb2-4ad9-b7e2-128e481e0a3b",
+      "event_id": "9017ae1a-28ee-479e-ba29-86608e1bf77d",
+      "user_id": "8363a864-b00b-4cc0-bc3b-13aea7a9f35e",
+      "event_type": "task.created",
+      "task_id": "7d0f0992-53df-454b-8a06-22650e0d6748",
+      "title": "New task created",
+      "message": "Your task \"Task: Late his.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:43.827600Z",
+      "read_at": null
+    },
+    {
+      "id": "6a8d71f7-5905-4862-b54d-bec86a09e060",
+      "event_id": "82078c0a-daac-4c6c-b324-758c3266b65f",
+      "user_id": "8363a864-b00b-4cc0-bc3b-13aea7a9f35e",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:43.821259Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

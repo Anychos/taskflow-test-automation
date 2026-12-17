@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:18 GMT
+server: uvicorn
+content-length: 1213
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "7751e39a-af44-4f90-84e6-51faf62d080c",
+      "event_id": "39fdfab5-fa5f-431c-9191-a4cc4479bf8a",
+      "user_id": "7137ef15-e972-4c83-aa8a-45a1f513a8e7",
+      "event_type": "task.completed",
+      "task_id": "e8b434cf-60a0-439d-8ac5-cb3f70c9fe7e",
+      "title": "Task completed",
+      "message": "Congratulations! You have completed \"Task: Center wall Mrs growth.\".",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:18.813978Z",
+      "read_at": null
+    },
+    {
+      "id": "3be010cd-e6d1-4456-9376-84b12fea5b5b",
+      "event_id": "906ca8ad-f276-4e01-b9df-a9fc5fc127ae",
+      "user_id": "7137ef15-e972-4c83-aa8a-45a1f513a8e7",
+      "event_type": "task.created",
+      "task_id": "e8b434cf-60a0-439d-8ac5-cb3f70c9fe7e",
+      "title": "New task created",
+      "message": "Your task \"Task: Center wall Mrs growth.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:18.811013Z",
+      "read_at": null
+    },
+    {
+      "id": "b027b3f7-d6cf-41d0-92fd-89ec6be5ee88",
+      "event_id": "5e69db73-3e3c-439f-9a28-f9a3232de6b7",
+      "user_id": "7137ef15-e972-4c83-aa8a-45a1f513a8e7",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:18.807419Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

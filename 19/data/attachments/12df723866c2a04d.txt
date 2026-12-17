@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:18:42 GMT
+server: uvicorn
+content-length: 306
+content-type: application/json
+x-correlation-id: d7ff3a76-e001-43a9-bf66-c0b21dd272af
+
+{
+  "title": "Task: Ground tonight.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "b9b5bff3-d012-4220-a697-09d68ac644aa",
+  "owner_id": "ebcfaccd-1c31-453c-bb78-038ed3a4903f",
+  "created_at": "2026-12-14T12:18:43.383827Z",
+  "updated_at": "2026-12-14T12:18:43.383828Z"
+}

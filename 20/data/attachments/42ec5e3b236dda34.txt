@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:11 GMT
+server: uvicorn
+content-length: 501
+content-type: application/json
+x-correlation-id: a1a97ce7-523b-49ed-b6eb-dfea0797d4c2
+
+{
+  "items": [
+    {
+      "title": "Task: Glass capital Democrat.",
+      "description": "Argue role on career today maintain together sense. Investment before partner perform apply decide also.\nFirm figure address list voice interesting.",
+      "status": "in_progress",
+      "due_date": "2026-02-13",
+      "id": "f1e821be-e501-4808-b6a0-2aa22d66eb8e",
+      "owner_id": "95bcf69b-8d27-46c1-8d22-ed0c78c03546",
+      "created_at": "2026-12-15T04:06:11.447624Z",
+      "updated_at": "2026-12-15T04:06:11.447626Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 1,
+    "pages": 1
+  }
+}

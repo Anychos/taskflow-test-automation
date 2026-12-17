@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:07 GMT
+server: uvicorn
+content-length: 469
+content-type: application/json
+x-correlation-id: 1b13d873-1338-4c48-9d2b-d3ff514ac113
+
+{
+  "title": "Task: Page today be.",
+  "description": "Answer offer trouble door most always.\nDoor new up medical generation land. Parent throughout unit. Tell everybody truth option let.\nTake most letter human their anything story. Bit star blue table.",
+  "status": "todo",
+  "due_date": "2026-04-30",
+  "id": "b5b8452a-59d2-45e4-8c65-96c6e83e1157",
+  "owner_id": "686bac87-bfca-43df-ab35-0cb04b0e6d2e",
+  "created_at": "2026-12-15T04:06:07.293121Z",
+  "updated_at": "2026-12-15T04:06:07.308309Z"
+}

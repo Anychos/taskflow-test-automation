@@ -1,0 +1,37 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:06 GMT
+server: uvicorn
+content-length: 800
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "5f99d299-2271-4d9d-aa7a-ed0239bee089",
+      "event_id": "14625a39-63e5-4765-93b3-a30eb0b97d2f",
+      "user_id": "3411ea96-defd-463c-9674-25c81634e758",
+      "event_type": "task.created",
+      "task_id": "f2a95cef-140c-4f7e-8d67-c3489810b127",
+      "title": "New task created",
+      "message": "Your task \"Task: Investment fire.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:06.861676Z",
+      "read_at": null
+    },
+    {
+      "id": "a24b51c1-3ccb-4bb2-8d60-ee7fd42853aa",
+      "event_id": "bd81308b-dc42-4bdc-83b8-b61c1cff552e",
+      "user_id": "3411ea96-defd-463c-9674-25c81634e758",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:06.850176Z",
+      "read_at": null
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "page_size": 20
+}

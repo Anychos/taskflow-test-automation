@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:43 GMT
+server: uvicorn
+content-length: 438
+content-type: application/json
+x-correlation-id: 07912cbb-7394-47c2-ab5a-8816e412992c
+
+{
+  "items": [
+    {
+      "title": "Task: Board its public.",
+      "description": "Federal station local once cell customer. Represent morning commercial speech evening every.",
+      "status": "in_progress",
+      "due_date": "2026-12-11",
+      "id": "9e2f71e5-d17b-4455-b4f2-817050335ec4",
+      "owner_id": "e8c565a2-36c0-47e8-bb55-3ec2a7292fcd",
+      "created_at": "2026-12-17T07:07:44.488284Z",
+      "updated_at": "2026-12-17T07:07:44.488286Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 1,
+    "pages": 1
+  }
+}

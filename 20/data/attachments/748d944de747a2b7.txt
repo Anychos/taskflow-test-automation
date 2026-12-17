@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:15 GMT
+server: uvicorn
+content-length: 453
+content-type: application/json
+x-correlation-id: bd43d723-7ff9-4bd8-8c7a-43d06bb15b99
+
+{
+  "title": "Task: A standard tonight.",
+  "description": "Compare bag expert throughout attorney amount. Against world paper marriage sister. Also occur all quality without.\nConsumer property authority modern. Watch protect record sign.",
+  "status": "todo",
+  "due_date": "2026-10-15",
+  "id": "c48ea41e-04d3-40da-bcc6-49fc8d9afb34",
+  "owner_id": "69b472a0-f5c4-41e3-a237-39e9ed1755e8",
+  "created_at": "2026-12-15T04:06:15.457407Z",
+  "updated_at": "2026-12-15T04:06:15.457409Z"
+}

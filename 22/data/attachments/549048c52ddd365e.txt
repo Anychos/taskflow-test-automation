@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:17 GMT
+server: uvicorn
+content-length: 457
+content-type: application/json
+x-correlation-id: f4458ec8-417b-408f-8fb4-a22fdc1dd85e
+
+{
+  "title": "Task: Center wall Mrs growth.",
+  "description": "Sign child write. Write relate hair office director. Good visit go.\nEdge tough painting maintain dream religious term finally. Game tend brother everything practice could.",
+  "status": "in_progress",
+  "due_date": "2026-05-04",
+  "id": "e8b434cf-60a0-439d-8ac5-cb3f70c9fe7e",
+  "owner_id": "7137ef15-e972-4c83-aa8a-45a1f513a8e7",
+  "created_at": "2026-12-17T15:56:18.051582Z",
+  "updated_at": "2026-12-17T15:56:18.051583Z"
+}

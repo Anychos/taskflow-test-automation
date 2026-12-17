@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:09:59 GMT
+server: uvicorn
+content-length: 301
+content-type: application/json
+x-correlation-id: 547c647a-9559-4b88-a252-54de442f44b3
+
+{
+  "title": "Task: Major win.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "43b214fe-23c8-49e5-9c38-8920ef59f1bf",
+  "owner_id": "07064e20-fc36-426b-9ccb-42f79ca83726",
+  "created_at": "2026-12-14T12:09:59.745778Z",
+  "updated_at": "2026-12-14T12:09:59.745779Z"
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:10:04 GMT
+server: uvicorn
+content-length: 320
+content-type: application/json
+x-correlation-id: d110bf28-91ef-4fa0-87b6-d5ac2e581c97
+
+{
+  "title": "Task: Record ahead nation good let.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "a289dbca-9db3-424d-a762-4a12b47a9f46",
+  "owner_id": "5944e6ee-5661-4c89-9d06-5ff6de52362f",
+  "created_at": "2026-12-14T12:10:05.079235Z",
+  "updated_at": "2026-12-14T12:10:05.079237Z"
+}

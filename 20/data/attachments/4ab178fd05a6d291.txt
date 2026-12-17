@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:10 GMT
+server: uvicorn
+content-length: 1198
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "29c32860-367b-4996-9437-fd3865224eac",
+      "event_id": "254caf68-aa5e-495a-97e1-28d90f798ade",
+      "user_id": "97b77c23-29ce-46db-9c77-796a0b417b7b",
+      "event_type": "task.deleted",
+      "task_id": "d33ef1da-d8df-44a8-a8fe-16243ac8827e",
+      "title": "Task deleted",
+      "message": "Your task \"Task: Century song describe.\" has been deleted.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:09.915933Z",
+      "read_at": null
+    },
+    {
+      "id": "d80399d8-2d89-45f3-a286-678bd30a3341",
+      "event_id": "429912e5-54e0-4782-9a06-fa0120c3d337",
+      "user_id": "97b77c23-29ce-46db-9c77-796a0b417b7b",
+      "event_type": "task.created",
+      "task_id": "d33ef1da-d8df-44a8-a8fe-16243ac8827e",
+      "title": "New task created",
+      "message": "Your task \"Task: Century song describe.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:09.912147Z",
+      "read_at": null
+    },
+    {
+      "id": "ce8540b4-dcc0-4397-8561-5c59968f1e92",
+      "event_id": "e4573084-629f-4f2e-9efc-e94f22cb30fe",
+      "user_id": "97b77c23-29ce-46db-9c77-796a0b417b7b",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:09.907570Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:14 GMT
+server: uvicorn
+content-length: 389
+content-type: application/json
+x-correlation-id: 05e87c76-a979-4573-9346-3fa778c75859
+
+{
+  "title": "Task: Figure large decade.",
+  "description": "Care board green issue report weight yet. Growth science just form current. Do watch expect action science.",
+  "status": "in_progress",
+  "due_date": "2026-02-27",
+  "id": "bcf8ca87-4c74-4e3f-8b54-c5fb91752cb8",
+  "owner_id": "00f20297-06a0-44d2-9f59-519cfaaf1607",
+  "created_at": "2026-12-15T04:06:14.506257Z",
+  "updated_at": "2026-12-15T04:06:14.506259Z"
+}

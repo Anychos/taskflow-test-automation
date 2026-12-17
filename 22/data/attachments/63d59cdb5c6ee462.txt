@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:19 GMT
+server: uvicorn
+content-length: 1198
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "4fd3bdee-df9f-42d1-a39d-7d6600573ac0",
+      "event_id": "a8c62a2e-9d53-476b-8ea2-cc2b67feb3d6",
+      "user_id": "e88d667f-6003-4286-b379-10e6938d6ad3",
+      "event_type": "task.deleted",
+      "task_id": "301998f9-2d01-49b1-88f1-fb5b40b861fc",
+      "title": "Task deleted",
+      "message": "Your task \"Task: Change best east dark.\" has been deleted.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:19.826224Z",
+      "read_at": null
+    },
+    {
+      "id": "b3e51b19-24f1-4aa6-94fb-0792c861a877",
+      "event_id": "52b53a2f-0cff-4831-ab3c-27f72859ad72",
+      "user_id": "e88d667f-6003-4286-b379-10e6938d6ad3",
+      "event_type": "task.created",
+      "task_id": "301998f9-2d01-49b1-88f1-fb5b40b861fc",
+      "title": "New task created",
+      "message": "Your task \"Task: Change best east dark.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:19.823432Z",
+      "read_at": null
+    },
+    {
+      "id": "8172857a-f9ad-4af6-a041-430ddec5d622",
+      "event_id": "1042f4c1-69a3-42f3-8be7-7608880d5e56",
+      "user_id": "e88d667f-6003-4286-b379-10e6938d6ad3",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:19.819832Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

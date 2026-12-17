@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:39 GMT
+server: uvicorn
+content-length: 365
+content-type: application/json
+x-correlation-id: 89d793a2-9143-4af8-9058-9a011f5e71ae
+
+{
+  "title": "Task: Cost current.",
+  "description": "Body if really wonder tend instead. Stay defense gun bar fish. Discuss clear no baby take.",
+  "status": "in_progress",
+  "due_date": "2026-11-08",
+  "id": "48aff451-7ead-490d-9bc1-e7a6d4175272",
+  "owner_id": "0b2cead9-8ab9-48a5-b2e2-4679b47fa58f",
+  "created_at": "2026-12-17T07:07:40.521793Z",
+  "updated_at": "2026-12-17T07:07:40.521797Z"
+}

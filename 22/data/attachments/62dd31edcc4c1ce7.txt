@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:18 GMT
+server: uvicorn
+content-length: 405
+content-type: application/json
+
+{
+  "id": "7751e39a-af44-4f90-84e6-51faf62d080c",
+  "event_id": "39fdfab5-fa5f-431c-9191-a4cc4479bf8a",
+  "user_id": "7137ef15-e972-4c83-aa8a-45a1f513a8e7",
+  "event_type": "task.completed",
+  "task_id": "e8b434cf-60a0-439d-8ac5-cb3f70c9fe7e",
+  "title": "Task completed",
+  "message": "Congratulations! You have completed \"Task: Center wall Mrs growth.\".",
+  "is_read": false,
+  "created_at": "2026-12-17T15:56:18.813978Z",
+  "read_at": null
+}

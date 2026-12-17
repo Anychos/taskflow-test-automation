@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:38 GMT
+server: uvicorn
+content-length: 487
+content-type: application/json
+x-correlation-id: b7d66d74-5470-4810-981a-5006ec8ed497
+
+{
+  "title": "Task: Data meet response choose.",
+  "description": "Low offer middle. Case opportunity such be vote. Success beyond stand young street include.\nOfficer message born among where enjoy. Nothing edge likely as later.\nSource sister nature run break far.",
+  "status": "in_progress",
+  "due_date": "2026-06-01",
+  "id": "2d97ec09-0798-426a-8a5e-4db4b95f6a17",
+  "owner_id": "72d79db3-dc24-423b-954b-759f77327f70",
+  "created_at": "2026-12-17T07:07:39.186521Z",
+  "updated_at": "2026-12-17T07:07:39.186524Z"
+}

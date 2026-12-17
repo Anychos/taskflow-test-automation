@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:44 GMT
+server: uvicorn
+content-length: 427
+content-type: application/json
+x-correlation-id: a8cbd320-fc37-49b9-96b1-a4a9b2c1cf46
+
+{
+  "title": "Task: Performance visit food.",
+  "description": "Research save stand ready save. House sister our agent call similar or. Cut cell represent cut beyond believe ready.\nSurface letter per others those.",
+  "status": "in_progress",
+  "due_date": null,
+  "id": "df0cfae5-d478-4c18-aaee-c63ae88ab131",
+  "owner_id": "894a6321-119c-43fb-b479-95ef6a3fbc03",
+  "created_at": "2026-12-17T07:07:45.287343Z",
+  "updated_at": "2026-12-17T07:07:45.308642Z"
+}

@@ -1,0 +1,37 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:39 GMT
+server: uvicorn
+content-length: 796
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "0c5128a9-bec3-4ddd-9437-4c6616d3a0f8",
+      "event_id": "82588381-e68b-4769-aebe-c7191233b3cb",
+      "user_id": "d78c6efd-6a8e-47b7-a25d-e1efc78526d6",
+      "event_type": "task.created",
+      "task_id": "0435fe7b-fd72-4614-a328-2308b58e3c19",
+      "title": "New task created",
+      "message": "Your task \"Task: Reveal good.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-14T12:18:39.040632Z",
+      "read_at": null
+    },
+    {
+      "id": "1bbbd801-c24e-4897-8ed0-c6587c1254e4",
+      "event_id": "140bd185-9bc3-4d94-91eb-50f1f4496306",
+      "user_id": "d78c6efd-6a8e-47b7-a25d-e1efc78526d6",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-14T12:18:39.037258Z",
+      "read_at": null
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "page_size": 20
+}

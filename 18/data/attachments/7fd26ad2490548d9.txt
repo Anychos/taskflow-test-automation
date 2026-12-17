@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:09:59 GMT
+server: uvicorn
+content-length: 312
+content-type: application/json
+x-correlation-id: dec84295-47d0-4b25-8746-88a824a4a40f
+
+{
+  "title": "Task: Improve pay security.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "3e3a26f3-25f8-4f3e-a086-6fa572deba82",
+  "owner_id": "794d3f83-cbdf-4e38-8c9f-8d508f1f117e",
+  "created_at": "2026-12-14T12:09:59.898328Z",
+  "updated_at": "2026-12-14T12:09:59.898330Z"
+}

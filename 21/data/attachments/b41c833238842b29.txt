@@ -1,0 +1,14 @@
+HTTP/1.1 404 Not Found
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 75
+content-type: application/json
+x-correlation-id: d9d00510-e56d-42da-955f-ccf2519918a2
+
+{
+  "error": {
+    "code": "TASK_NOT_FOUND",
+    "message": "Task not found",
+    "details": []
+  }
+}

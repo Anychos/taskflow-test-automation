@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:12 GMT
+server: uvicorn
+content-length: 413
+content-type: application/json
+x-correlation-id: 66783191-da28-4d17-919b-189a802fab8d
+
+{
+  "title": "Task: Recently professor.",
+  "description": "Sea street start fast apply.\nDecide cost authority themselves article vote its. Chair nation front. Kind everything ready behavior prevent.",
+  "status": "in_progress",
+  "due_date": null,
+  "id": "98d99b15-5f08-4784-b5d8-1d6a872a05d8",
+  "owner_id": "3e83d73c-4b4d-47df-9421-beafc2b2c80b",
+  "created_at": "2026-12-15T04:06:12.907291Z",
+  "updated_at": "2026-12-15T04:06:12.921538Z"
+}

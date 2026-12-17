@@ -1,0 +1,1 @@
+curl --request GET --url http://localhost:8000/api/v1/tasks/b9b5bff3-d012-4220-a697-09d68ac644aa --header 'host: localhost:8000' --header 'accept: */*' --header 'accept-encoding: gzip, deflate' --header 'connection: keep-alive' --header 'user-agent: python-httpx/0.28.1' --header 'origin: http://localhost:8000' --header 'x-csrf-token: [REDACTED]' --header 'cookie: [REDACTED]'

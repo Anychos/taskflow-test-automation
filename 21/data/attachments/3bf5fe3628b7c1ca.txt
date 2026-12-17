@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 485
+content-type: application/json
+x-correlation-id: 32aa01e2-f8ae-49cc-ab36-4c44eb00bd5a
+
+{
+  "title": "Task: Current relationship reflect use.",
+  "description": "Along form decision our. Wide poor Mr human door project.\nFactor air our collection evidence house. Consumer house week appear talk late picture. Grow school theory person deal should song effort.",
+  "status": "todo",
+  "due_date": "2026-06-27",
+  "id": "1320f869-8c7b-4c9c-87f5-6ce9bbd6cc81",
+  "owner_id": "1895754b-0dea-4c79-85fe-9ab87bb1286e",
+  "created_at": "2026-12-17T07:07:47.926133Z",
+  "updated_at": "2026-12-17T07:07:47.926135Z"
+}

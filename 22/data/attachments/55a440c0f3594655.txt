@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:22 GMT
+server: uvicorn
+content-length: 404
+content-type: application/json
+x-correlation-id: 53c53e10-2f6c-4544-99ae-40281c8e7ceb
+
+{
+  "title": "Task: Campaign responsibility voice.",
+  "description": "Brother theory morning model although. Draw ready time main although. Article term determine buy part hear word.",
+  "status": "in_progress",
+  "due_date": "2026-11-28",
+  "id": "624837d7-ec64-49c6-a515-4b653ae6bede",
+  "owner_id": "fd7d5e13-25af-4c9d-bfb3-2b77c4941256",
+  "created_at": "2026-12-17T15:56:22.929676Z",
+  "updated_at": "2026-12-17T15:56:22.929679Z"
+}

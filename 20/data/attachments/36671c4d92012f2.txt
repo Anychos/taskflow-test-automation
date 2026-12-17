@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:14 GMT
+server: uvicorn
+content-length: 485
+content-type: application/json
+x-correlation-id: c8f7506f-b1cc-4ca2-9be2-5d93f1581efc
+
+{
+  "title": "Task: Produce realize fire effort we.",
+  "description": "Generation decade education pick wife practice evidence job. Method determine price vote name school.\nParticular lawyer or then evening already. According open value move prove describe city.",
+  "status": "in_progress",
+  "due_date": "2026-10-15",
+  "id": "f22ff40e-a9b3-494a-af25-f1da15f999a6",
+  "owner_id": "9029c58e-bc85-4a4b-94b9-f6cf61531aa2",
+  "created_at": "2026-12-15T04:06:15.232386Z",
+  "updated_at": "2026-12-15T04:06:15.232388Z"
+}

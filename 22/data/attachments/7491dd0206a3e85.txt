@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:20 GMT
+server: uvicorn
+content-length: 430
+content-type: application/json
+x-correlation-id: e6d3a09e-7dfc-4ddf-a7b8-59b345f046fc
+
+{
+  "title": "Task: Magazine action art class.",
+  "description": "Operation likely whether movie most company. Buy charge moment ability consider most discuss. Month those may information probably whose performance.",
+  "status": "done",
+  "due_date": "2026-09-14",
+  "id": "9c4dc030-7c78-429b-9da7-9f1fc393a481",
+  "owner_id": "194e7e0c-5612-4cc6-a415-e8846a090a72",
+  "created_at": "2026-12-17T15:56:21.182416Z",
+  "updated_at": "2026-12-17T15:56:21.190565Z"
+}

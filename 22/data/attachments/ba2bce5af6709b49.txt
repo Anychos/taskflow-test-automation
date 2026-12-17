@@ -1,0 +1,1 @@
+curl --request GET --url http://localhost:8001/api/v1/notifications --header 'host: localhost:8001' --header 'accept: */*' --header 'accept-encoding: gzip, deflate' --header 'connection: keep-alive' --header 'user-agent: python-httpx/0.28.1' --header 'x-service-token: [REDACTED]' --header 'x-user-id: e71eb2b0-76d8-43e7-90f7-11a4017c72b5'

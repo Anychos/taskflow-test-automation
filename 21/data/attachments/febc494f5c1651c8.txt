@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 499
+content-type: application/json
+x-correlation-id: e0f790e4-25cc-488a-b69a-9c49b61d075c
+
+{
+  "items": [
+    {
+      "title": "Task: Many safe book author commercial.",
+      "description": "Across body data level hope bring college. Strategy within trouble be effort marriage. Professor term least daughter garden. Southern blood eat.",
+      "status": "todo",
+      "due_date": "2026-02-27",
+      "id": "ee37b430-2871-4213-8351-e0b642b84b39",
+      "owner_id": "193f3957-6409-4add-95cd-f1e62aa9951e",
+      "created_at": "2026-12-17T07:07:47.727894Z",
+      "updated_at": "2026-12-17T07:07:47.727896Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 1,
+    "pages": 1
+  }
+}

@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:40 GMT
+server: uvicorn
+content-length: 1180
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "3c763b96-4cf4-4215-8827-2b82999dce8d",
+      "event_id": "58e2bc1f-faa1-44c6-a83e-bb60fd4e01fe",
+      "user_id": "0b2cead9-8ab9-48a5-b2e2-4679b47fa58f",
+      "event_type": "task.updated",
+      "task_id": "48aff451-7ead-490d-9bc1-e7a6d4175272",
+      "title": "Task updated",
+      "message": "Your task \"Task: Cost current.\" has been updated.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:40.793678Z",
+      "read_at": null
+    },
+    {
+      "id": "ebf57940-ff02-4cd0-bdeb-26e24735e11d",
+      "event_id": "a1800f5b-68ba-439c-9fa5-857b9ccfce8e",
+      "user_id": "0b2cead9-8ab9-48a5-b2e2-4679b47fa58f",
+      "event_type": "task.created",
+      "task_id": "48aff451-7ead-490d-9bc1-e7a6d4175272",
+      "title": "New task created",
+      "message": "Your task \"Task: Cost current.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:40.788188Z",
+      "read_at": null
+    },
+    {
+      "id": "f82455bc-e34d-46f8-a7ca-85b60430d8dd",
+      "event_id": "642ac8b3-93a5-4505-a881-090e242d88e4",
+      "user_id": "0b2cead9-8ab9-48a5-b2e2-4679b47fa58f",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:40.782224Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

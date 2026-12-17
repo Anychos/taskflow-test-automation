@@ -1,0 +1,37 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:15 GMT
+server: uvicorn
+content-length: 808
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "c8159df3-2e40-4989-8fce-34b5d4f8e97f",
+      "event_id": "dd098362-d5e2-4c59-92af-ee9f05988ad4",
+      "user_id": "028b6921-1b21-4b82-81ab-18634fdfd4a2",
+      "event_type": "task.created",
+      "task_id": "ad098172-7c7a-49f9-b1e5-a62e4efcc878",
+      "title": "New task created",
+      "message": "Your task \"Task: Nothing impact recently.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:15.774343Z",
+      "read_at": null
+    },
+    {
+      "id": "c49c4830-8a9e-4609-a3ac-24a568aecb29",
+      "event_id": "1452f17c-b798-4e44-95f9-cb23b785c432",
+      "user_id": "028b6921-1b21-4b82-81ab-18634fdfd4a2",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:15.769587Z",
+      "read_at": null
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "page_size": 20
+}

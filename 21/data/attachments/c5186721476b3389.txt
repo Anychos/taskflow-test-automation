@@ -1,0 +1,23 @@
+HTTP/1.1 422 Unprocessable Entity
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 182
+content-type: application/json
+x-correlation-id: 971565a6-6a11-4cd3-9459-b805593a65ca
+
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request data",
+    "details": [
+      {
+        "loc": [
+          "query",
+          "limit"
+        ],
+        "msg": "Input should be less than or equal to 50",
+        "type": "less_than_equal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:43 GMT
+server: uvicorn
+content-length: 442
+content-type: application/json
+x-correlation-id: a24efd78-607d-41a2-89ef-cbeb03e5e21c
+
+{
+  "title": "Release checklist completed",
+  "description": "Difficult author game doctor think prove worry together.\nTax voice strategy pressure. Anything might method they leave really these include. Must seem personal meet.",
+  "status": "done",
+  "due_date": "2026-10-25",
+  "id": "48fa1f99-ded0-44f0-942f-36a8a05058ca",
+  "owner_id": "4b33ecb0-6b7f-466b-84b8-43850272284d",
+  "created_at": "2026-12-17T07:07:44.657370Z",
+  "updated_at": "2026-12-17T07:07:44.665686Z"
+}

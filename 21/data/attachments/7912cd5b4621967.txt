@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 420
+content-type: application/json
+x-correlation-id: 6ea2424f-4dc5-4687-84be-a3f38e571aa3
+
+{
+  "title": "Task: Under southern place important.",
+  "description": "Score travel learn no. Ago player work reality perhaps sort. Speech every note do second. Per pick answer trial what form rich.",
+  "status": "in_progress",
+  "due_date": "2026-03-23",
+  "id": "f9beb320-62f8-44c3-a5f5-688fa056ad19",
+  "owner_id": "b11eb3b2-eb18-4506-b6e3-30ae3809bce8",
+  "created_at": "2026-12-17T07:07:47.240663Z",
+  "updated_at": "2026-12-17T07:07:47.240664Z"
+}

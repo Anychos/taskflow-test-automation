@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:16 GMT
+server: uvicorn
+content-length: 464
+content-type: application/json
+x-correlation-id: 3eebb2c4-60f4-4563-b956-127503076c92
+
+{
+  "title": "Task: Most lot pay free.",
+  "description": "Reflect PM true ahead activity at. Movie live economic science adult. With be reason any least difference.\nTake should care for later develop. Large research interview art exactly as.",
+  "status": "in_progress",
+  "due_date": "2026-03-14",
+  "id": "d695f984-80d6-45d6-8dc0-927c4d71c86a",
+  "owner_id": "e71eb2b0-76d8-43e7-90f7-11a4017c72b5",
+  "created_at": "2026-12-17T15:56:16.878777Z",
+  "updated_at": "2026-12-17T15:56:16.878779Z"
+}

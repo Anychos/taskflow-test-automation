@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:46 GMT
+server: uvicorn
+content-length: 482
+content-type: application/json
+x-correlation-id: eca5b8ca-b1eb-43a5-be5d-e06396dc893d
+
+{
+  "title": "Task: Score what population continue.",
+  "description": "Growth laugh section physical place. Watch few enter quality news. Hit doctor article box traditional add.\nOne step out. Start during enough beyond. National security half wish such enjoy.",
+  "status": "in_progress",
+  "due_date": "2026-09-15",
+  "id": "882e4cdb-2e70-455e-9076-d50879cdbce5",
+  "owner_id": "193f3957-6409-4add-95cd-f1e62aa9951e",
+  "created_at": "2026-12-17T07:07:47.735293Z",
+  "updated_at": "2026-12-17T07:07:47.735295Z"
+}

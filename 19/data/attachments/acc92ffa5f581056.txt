@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:18:42 GMT
+server: uvicorn
+content-length: 319
+content-type: application/json
+x-correlation-id: 4fdf6485-16a6-441c-b19b-19bacd109026
+
+{
+  "title": "Task: Modern spring phone control.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "55d8b576-32c1-443b-a19a-687aa7a617bb",
+  "owner_id": "fe066a1c-59f7-4a13-ae15-04f04165b92b",
+  "created_at": "2026-12-14T12:18:43.509059Z",
+  "updated_at": "2026-12-14T12:18:43.509060Z"
+}

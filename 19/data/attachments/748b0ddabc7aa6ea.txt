@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Mon, 14 Dec 2026 12:18:48 GMT
+server: uvicorn
+content-length: 307
+content-type: application/json
+x-correlation-id: 1f43bdfa-0056-4dc5-a5ff-ca73ba8a341d
+
+{
+  "title": "Task: Among like them.",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "8925a041-f3ed-4dcc-b9e2-fefe8e784dc4",
+  "owner_id": "3767b9d8-1e0b-4d3b-a2ae-ccffc76b962c",
+  "created_at": "2026-12-14T12:18:49.165925Z",
+  "updated_at": "2026-12-14T12:18:49.165926Z"
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:43 GMT
+server: uvicorn
+content-length: 305
+content-type: application/json
+x-correlation-id: f3414e66-3ef2-409d-a98a-4356822712e5
+
+{
+  "title": "Task: History nothing age.",
+  "description": "Review the test results",
+  "status": "in_progress",
+  "due_date": "2030-06-20",
+  "id": "037ffa3f-eecc-4d17-8901-1f5389bc816a",
+  "owner_id": "c5ee3c28-7e50-4fb4-a4a2-551cf3fda446",
+  "created_at": "2026-12-17T07:07:44.155280Z",
+  "updated_at": "2026-12-17T07:07:44.155282Z"
+}

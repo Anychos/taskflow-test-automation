@@ -1,0 +1,25 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:38 GMT
+server: uvicorn
+content-length: 397
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "57d893c0-007a-4f79-8295-9fa051352607",
+      "event_id": "610a81b9-a1f7-45fd-bf1b-178b2d9413b4",
+      "user_id": "d8d63ef2-00b9-46cf-9f2b-1a040f09ffcf",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:38.757968Z",
+      "read_at": null
+    }
+  ],
+  "total": 1,
+  "page": 1,
+  "page_size": 20
+}

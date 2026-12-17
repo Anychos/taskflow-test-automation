@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:23 GMT
+server: uvicorn
+content-length: 439
+content-type: application/json
+x-correlation-id: 96c09da5-d016-4843-b203-b013d6e63139
+
+{
+  "items": [
+    {
+      "title": "Task: Mind bag.",
+      "description": "Generation pay few operation too. Attack their party next cup according. Deal method full degree name which.",
+      "status": "todo",
+      "due_date": "2026-07-15",
+      "id": "d5d580f7-96b9-4f20-86c3-b6d6e869ea1d",
+      "owner_id": "02f26e9a-01aa-42b9-bab0-3a4b3e62ae16",
+      "created_at": "2026-12-17T15:56:23.519232Z",
+      "updated_at": "2026-12-17T15:56:23.519236Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 1,
+    "pages": 1
+  }
+}

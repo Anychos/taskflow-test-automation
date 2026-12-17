@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 04:06:08 GMT
+server: uvicorn
+content-length: 1219
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "4a7ede89-5ebe-42b4-a400-a3f2b294ec63",
+      "event_id": "8574551c-1e37-490b-b161-4ba43a45b685",
+      "user_id": "34bcf151-dd08-4448-85b0-05cbfa7d26cf",
+      "event_type": "task.completed",
+      "task_id": "bbf25e5d-67a1-4393-ac0c-c22965bec269",
+      "title": "Task completed",
+      "message": "Congratulations! You have completed \"Task: Season foot factor why up.\".",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:08.901442Z",
+      "read_at": null
+    },
+    {
+      "id": "3b0fd335-bcba-46c5-a1ea-b01194ca641a",
+      "event_id": "523ddf39-7308-492e-bc50-f9d9c92f4cb3",
+      "user_id": "34bcf151-dd08-4448-85b0-05cbfa7d26cf",
+      "event_type": "task.created",
+      "task_id": "bbf25e5d-67a1-4393-ac0c-c22965bec269",
+      "title": "New task created",
+      "message": "Your task \"Task: Season foot factor why up.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:08.897592Z",
+      "read_at": null
+    },
+    {
+      "id": "72b037d1-50aa-44a6-bd3f-93a292bb6a61",
+      "event_id": "ce223412-b688-4c56-8d22-4f69d75d0722",
+      "user_id": "34bcf151-dd08-4448-85b0-05cbfa7d26cf",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-15T04:06:08.893046Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:09:58 GMT
+server: uvicorn
+content-length: 404
+content-type: application/json
+
+{
+  "id": "31628dfd-38c6-4e5c-a997-1e958048ed50",
+  "event_id": "c8f85c4a-5929-4d74-9858-7ea2afa008a2",
+  "user_id": "cb8f91ce-c94b-4147-b4aa-896b1963b7b4",
+  "event_type": "task.created",
+  "task_id": "59b8b891-2494-4dd0-9c01-87cd8eab3984",
+  "title": "New task created",
+  "message": "Your task \"Task: Draw red behavior.\" has been created successfully.",
+  "is_read": false,
+  "created_at": "2026-12-14T12:09:58.618115Z",
+  "read_at": null
+}

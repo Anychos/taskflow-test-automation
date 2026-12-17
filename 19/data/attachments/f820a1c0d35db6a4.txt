@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:40 GMT
+server: uvicorn
+content-length: 305
+content-type: application/json
+x-correlation-id: 5ff92057-88d5-4e2c-ab22-4d99990e313a
+
+{
+  "title": "Task: Draw discuss mission.",
+  "description": "Prepare the release checklist",
+  "status": "done",
+  "due_date": "2030-06-15",
+  "id": "51745ff5-728a-460d-8f06-c4a4919d094a",
+  "owner_id": "ff7db0ad-50fc-4bd4-aade-3deba544baa1",
+  "created_at": "2026-12-14T12:18:40.986492Z",
+  "updated_at": "2026-12-14T12:18:40.995310Z"
+}

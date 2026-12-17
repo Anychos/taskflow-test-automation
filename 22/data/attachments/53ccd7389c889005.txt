@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:16 GMT
+server: uvicorn
+content-length: 1190
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "dc7acc05-b9f4-41dd-a031-13e184cbeb33",
+      "event_id": "fddd94c5-1602-4f2f-83cd-cd41ce75e678",
+      "user_id": "e71eb2b0-76d8-43e7-90f7-11a4017c72b5",
+      "event_type": "task.updated",
+      "task_id": "d695f984-80d6-45d6-8dc0-927c4d71c86a",
+      "title": "Task updated",
+      "message": "Your task \"Task: Most lot pay free.\" has been updated.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:17.801258Z",
+      "read_at": null
+    },
+    {
+      "id": "6f073963-c6d4-4f79-a750-13e4165fcd9c",
+      "event_id": "03634b25-6e40-4012-bc46-96268df1a125",
+      "user_id": "e71eb2b0-76d8-43e7-90f7-11a4017c72b5",
+      "event_type": "task.created",
+      "task_id": "d695f984-80d6-45d6-8dc0-927c4d71c86a",
+      "title": "New task created",
+      "message": "Your task \"Task: Most lot pay free.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:17.797703Z",
+      "read_at": null
+    },
+    {
+      "id": "979e1c77-7da3-493c-a9b7-9b4b0cc1fd01",
+      "event_id": "67038e4a-71f5-4a82-9a39-4bcd35a0b43b",
+      "user_id": "e71eb2b0-76d8-43e7-90f7-11a4017c72b5",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T15:56:17.791446Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

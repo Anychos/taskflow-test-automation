@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 15:56:23 GMT
+server: uvicorn
+content-length: 405
+content-type: application/json
+x-correlation-id: 3bf788df-e85d-4fe6-9dca-34216bb6aa18
+
+{
+  "items": [
+    {
+      "title": "Task: Wonder back low recently big.",
+      "description": "Civil traditional article finish coach teacher.",
+      "status": "in_progress",
+      "due_date": "2026-08-28",
+      "id": "886498ee-6a74-4ef9-ae6f-268f5cf8841f",
+      "owner_id": "9d24faf2-7620-45ec-b40f-dcd2314699a6",
+      "created_at": "2026-12-17T15:56:23.673751Z",
+      "updated_at": "2026-12-17T15:56:23.673753Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 1,
+    "pages": 1
+  }
+}

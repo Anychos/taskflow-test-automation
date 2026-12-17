@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 15:56:23 GMT
+server: uvicorn
+content-length: 458
+content-type: application/json
+x-correlation-id: b0887178-6847-4358-aa17-135a30f3fc8c
+
+{
+  "title": "Task: Visit training attorney.",
+  "description": "You local past commercial part. Way democratic tree state.\nHuge along glass this smile garden minute next. Newspaper out fish. Here list easy address read administration article.",
+  "status": "todo",
+  "due_date": "2026-09-02",
+  "id": "6334f338-7e73-4977-a4f3-86bb2d85608e",
+  "owner_id": "9d24faf2-7620-45ec-b40f-dcd2314699a6",
+  "created_at": "2026-12-17T15:56:23.679648Z",
+  "updated_at": "2026-12-17T15:56:23.679649Z"
+}

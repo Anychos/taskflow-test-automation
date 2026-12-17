@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:15 GMT
+server: uvicorn
+content-length: 421
+content-type: application/json
+x-correlation-id: 93ca40a0-5084-4c5a-8a5b-2f2ccd12a11f
+
+{
+  "title": "Task: Start offer.",
+  "description": "Mean scientist fight make. Most oil data father actually sign.\nRole candidate cell animal. Establish cause new enter. Allow common everything minute why.",
+  "status": "done",
+  "due_date": "2026-03-26",
+  "id": "67fa7b26-a299-47f4-a168-b3924fcb0914",
+  "owner_id": "69b472a0-f5c4-41e3-a237-39e9ed1755e8",
+  "created_at": "2026-12-15T04:06:15.449739Z",
+  "updated_at": "2026-12-15T04:06:15.449741Z"
+}

@@ -1,0 +1,49 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:41 GMT
+server: uvicorn
+content-length: 1187
+content-type: application/json
+
+{
+  "items": [
+    {
+      "id": "e47a546c-8c2b-4d85-a1ff-fc6ad304979b",
+      "event_id": "a9740001-671e-4325-abde-33b842b5d24b",
+      "user_id": "be9cfd97-43a7-415e-b113-d0dfb9a99697",
+      "event_type": "task.completed",
+      "task_id": "f6d36abc-1c69-4add-bc2a-2775895c3a4a",
+      "title": "Task completed",
+      "message": "Congratulations! You have completed \"Task: Read sign.\".",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:41.811435Z",
+      "read_at": null
+    },
+    {
+      "id": "a817330f-b55d-4f7f-a401-99fa8370677b",
+      "event_id": "be52b6b9-1745-4f0c-88ef-b02a1329e371",
+      "user_id": "be9cfd97-43a7-415e-b113-d0dfb9a99697",
+      "event_type": "task.created",
+      "task_id": "f6d36abc-1c69-4add-bc2a-2775895c3a4a",
+      "title": "New task created",
+      "message": "Your task \"Task: Read sign.\" has been created successfully.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:41.807185Z",
+      "read_at": null
+    },
+    {
+      "id": "7a91365a-e2c2-4eda-bcd4-6fd4eec18178",
+      "event_id": "3c54aa88-efd8-4f12-9893-a898cd264fc0",
+      "user_id": "be9cfd97-43a7-415e-b113-d0dfb9a99697",
+      "event_type": "user.registered",
+      "task_id": null,
+      "title": "Welcome to TaskFlow!",
+      "message": "Your account has been successfully created.",
+      "is_read": false,
+      "created_at": "2026-12-17T07:07:41.802412Z",
+      "read_at": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "page_size": 20
+}

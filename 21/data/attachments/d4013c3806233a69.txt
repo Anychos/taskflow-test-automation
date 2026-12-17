@@ -1,0 +1,23 @@
+HTTP/1.1 422 Unprocessable Entity
+date: Thu, 17 Dec 2026 07:07:36 GMT
+server: uvicorn
+content-length: 170
+content-type: application/json
+x-correlation-id: 6b870bdc-028e-4a11-aa2c-dbcbb0972269
+
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request data",
+    "details": [
+      {
+        "loc": [
+          "body",
+          "email"
+        ],
+        "msg": "Value error, Invalid email format",
+        "type": "value_error"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Thu, 17 Dec 2026 07:07:40 GMT
+server: uvicorn
+content-length: 401
+content-type: application/json
+x-correlation-id: 51718d0a-0fd2-4a7f-9a0d-590d707c326f
+
+{
+  "title": "Task: Read sign.",
+  "description": "True a rate another. Writer most certainly fact talk themselves.\nHerself leave appear ever. Situation young across study theory.",
+  "status": "in_progress",
+  "due_date": "2026-03-06",
+  "id": "f6d36abc-1c69-4add-bc2a-2775895c3a4a",
+  "owner_id": "be9cfd97-43a7-415e-b113-d0dfb9a99697",
+  "created_at": "2026-12-17T07:07:41.744658Z",
+  "updated_at": "2026-12-17T07:07:41.744660Z"
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:43 GMT
+server: uvicorn
+content-length: 300
+content-type: application/json
+x-correlation-id: c3a6165a-d0a2-4d48-aa67-fe1a8835bac3
+
+{
+  "title": "Task: Company present.",
+  "description": "Prepare the release checklist",
+  "status": "done",
+  "due_date": "2030-06-15",
+  "id": "36d4e478-d615-4299-bd36-f9a6d03927dc",
+  "owner_id": "89a07764-dce0-4f0a-b20c-1891c619b6b1",
+  "created_at": "2026-12-14T12:18:43.899760Z",
+  "updated_at": "2026-12-14T12:18:43.905064Z"
+}

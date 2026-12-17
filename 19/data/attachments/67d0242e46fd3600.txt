@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:38 GMT
+server: uvicorn
+content-length: 351
+content-type: application/json
+
+{
+  "id": "c4a3bde4-83c3-4899-8d4f-235e1160d66b",
+  "event_id": "febe8c99-5879-4687-a56f-789f18a788df",
+  "user_id": "2dd3d316-db00-49fc-aaff-554448a67ec5",
+  "event_type": "user.registered",
+  "task_id": null,
+  "title": "Welcome to TaskFlow!",
+  "message": "Your account has been successfully created.",
+  "is_read": false,
+  "created_at": "2026-12-14T12:18:38.037920Z",
+  "read_at": null
+}

@@ -1,0 +1,17 @@
+HTTP/1.1 201 Created
+date: Tue, 15 Dec 2026 04:06:07 GMT
+server: uvicorn
+content-length: 476
+content-type: application/json
+x-correlation-id: 8ba52f95-7ea2-4f77-9bef-ed1135d43ad5
+
+{
+  "title": "Task: Page today be.",
+  "description": "Answer offer trouble door most always.\nDoor new up medical generation land. Parent throughout unit. Tell everybody truth option let.\nTake most letter human their anything story. Bit star blue table.",
+  "status": "in_progress",
+  "due_date": "2026-04-30",
+  "id": "b5b8452a-59d2-45e4-8c65-96c6e83e1157",
+  "owner_id": "686bac87-bfca-43df-ab35-0cb04b0e6d2e",
+  "created_at": "2026-12-15T04:06:07.293121Z",
+  "updated_at": "2026-12-15T04:06:07.293123Z"
+}

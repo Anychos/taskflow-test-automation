@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 12:18:43 GMT
+server: uvicorn
+content-length: 299
+content-type: application/json
+x-correlation-id: cd91823b-939b-41e6-bde5-8daa71e17cc3
+
+{
+  "title": "New task title",
+  "description": "Prepare the release checklist",
+  "status": "in_progress",
+  "due_date": "2030-06-15",
+  "id": "c1bd07bf-e3ca-4cf2-9507-b7cae17c41be",
+  "owner_id": "ed19cef9-aef7-4052-9dcd-ffe082b7933c",
+  "created_at": "2026-12-14T12:18:43.770671Z",
+  "updated_at": "2026-12-14T12:18:43.775991Z"
+}

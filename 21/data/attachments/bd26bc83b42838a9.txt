@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Thu, 17 Dec 2026 07:07:39 GMT
+server: uvicorn
+content-length: 412
+content-type: application/json
+
+{
+  "id": "c2923ec0-197d-4b38-9667-014719bccfda",
+  "event_id": "bd47694e-1213-4e83-8e5d-def5ab9bd443",
+  "user_id": "72d79db3-dc24-423b-954b-759f77327f70",
+  "event_type": "task.created",
+  "task_id": "2d97ec09-0798-426a-8a5e-4db4b95f6a17",
+  "title": "New task created",
+  "message": "Your task \"Task: Data meet response choose.\" has been created successfully.",
+  "is_read": false,
+  "created_at": "2026-12-17T07:07:39.770087Z",
+  "read_at": null
+}
