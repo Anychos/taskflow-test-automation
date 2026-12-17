@@ -1,0 +1,30 @@
+[llm]
+base_url = "http://127.0.0.1:10088/v1"
+model_id = "Xylolabs/Sico-GUI-4B-GGUF"
+temperature = 0.0
+max_tokens = 1024
+timeout_seconds = 90
+max_retries = 1
+
+[appium]
+server_url = "http://127.0.0.1:4723"
+device_udid = "emulator-5554"
+app_package = "com.taskflow.app"
+app_activity = "com.taskflow.app.MainActivity"
+
+[agent]
+max_steps = 30
+max_duration_seconds = 300
+max_consecutive_invalid_actions = 2
+max_repeated_actions = 3
+coordinate_scale = 1000
+
+[target]
+host_api_url = "http://localhost:18080"
+device_api_url = "http://10.0.2.2:18080/"
+origin = "http://localhost:5173"
+
+[reporting]
+artifacts_dir = "artifacts/ai_mobile"
+save_screenshots = true
+langfuse_enabled = false

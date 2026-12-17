@@ -26,3 +26,5 @@ swagger-coverage-history.json
 swagger-coverage-report.html
 swagger-coverage-report.json
 questions-qa.md
+/artifacts/ai_mobile/
+/configs/ai_mobile.local.toml
